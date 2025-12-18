@@ -1,7 +1,7 @@
 #[test_only]
 module interest_math::i16_tests;
 
-use interest_math::i16::{Self, from_u16, negative_from_u64 as negative_from};
+use interest_math::i16::{Self, from_u16, negative_from_u16 as negative_from};
 use sui::test_utils::assert_eq;
 
 #[test]
